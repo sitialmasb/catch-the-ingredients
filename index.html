@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Ingredients!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>Catch the Ingredients!</h1>
+            <div class="stats">
+                <p>Score: <span id="score">0</span></p>
+                <p>Lives: <span id="lives">3</span></p>
+            </div>
+        </div>
+
+        <div id="recipeDisplay" class="recipe-display">
+            <h2>Make: <span id="currentRecipeName"></span></h2>
+            <ul id="ingredientsList" class="ingredients-list"></ul>
+        </div>
+
+        <div id="gameArea" class="game-area">
+            <div id="player" class="player"></div>
+        </div>
+
+        <div id="gameOverScreen" class="game-over-screen" style="display: none;">
+            <h2>GAME OVER!</h2>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <button id="restartButton">Play Again</button>
+        </div>
+
+        <div id="startScreen" class="start-screen">
+            <h2>Welcome to the Kitchen!</h2>
+            <p>Catch the right ingredients to make delicious meals.</p>
+            <p>Use **mouse** on PC or **finger** on Mobile.</p>
+            <button id="startButton">Start Cooking!</button>
+        </div>
+
+        <div id="mealCompleteScreen" class="meal-complete-screen" style="display: none;">
+            <h2>Meal Ready!</h2>
+            <p>Your order is served!</p>
+            <div id="finalMealVisual" class="final-meal-visual"></div>
+            <button id="nextLevelButton">Next Order!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
